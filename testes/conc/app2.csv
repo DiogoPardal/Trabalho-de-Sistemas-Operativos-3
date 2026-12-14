@@ -1,0 +1,5 @@
+# Aplicacao 2 (concorrencia): bursts curtos com E/S frequente
+100,150,0,[1,-1,2,3]
+100,150,0,[4,5,-6]
+100,150,0,[1,7,8]
+100,0,0,[-9,10,2]

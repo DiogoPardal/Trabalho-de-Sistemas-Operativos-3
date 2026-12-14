@@ -1,0 +1,4 @@
+# CLOCK: a pagina nova ocupa o lugar (frame) da vitima e o ponteiro avanca para a posicao seguinte
+# Com a regra antiga do TP2 (pagina nova no fim da lista) dava 9 faltas e vitimas 2,1,4,2,5
+# tempo_cpu_ms, tempo_bloqueio_ms, nice, [paginas] (negativo = escrita)
+50,0,0,[2,3,1,4,3,2,5,3,4,2,5]

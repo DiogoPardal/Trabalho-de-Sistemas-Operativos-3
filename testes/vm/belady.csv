@@ -1,0 +1,3 @@
+# Anomalia de Belady (FIFO): 1,2,3,4,1,2,5,1,2,3,4,5 - com 5 frames ha MAIS faltas do que com 4
+# tempo_cpu_ms, tempo_bloqueio_ms, nice, [paginas] (negativo = escrita)
+50,0,0,[1,2,3,4,1,2,5,1,2,3,4,5]

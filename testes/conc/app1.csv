@@ -1,0 +1,4 @@
+# Aplicacao 1 (concorrencia): CPU + E/S, varias paginas com escritas
+300,100,0,[1,2,-3,4,5]
+200,50,0,[1,-2,6,7]
+300,0,0,[3,4,-8,1,9]

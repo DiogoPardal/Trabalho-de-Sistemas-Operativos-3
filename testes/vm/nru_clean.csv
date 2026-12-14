@@ -1,0 +1,3 @@
+# Paginas limpas vs modificadas: NRU prefere a classe 0 (R=0,M=0) e evita escritas em swap
+# tempo_cpu_ms, tempo_bloqueio_ms, nice, [paginas] (negativo = escrita)
+50,0,0,[-5,-5,-5,2,1,3,-3,5,2,3]

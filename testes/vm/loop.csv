@@ -1,0 +1,3 @@
+# Ciclo de 5 paginas com 4 frames (threshold 1): pior caso do LRU
+# tempo_cpu_ms, tempo_bloqueio_ms, nice, [paginas] (negativo = escrita)
+50,0,0,[1,2,3,4,5,1,2,3,4,5,1,2,3,4,5,1,2,3,4,5]
